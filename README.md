@@ -1,6 +1,6 @@
 # ResumeIQ
 
-## What is this? (no coding knowledge needed)
+## What is this? 
 
 Imagine you're applying for a job. You have a resume, and the job posting has a long
 list of things they want ("5 years of Python," "experience with teamwork," etc.). It's
